@@ -4,8 +4,8 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
-  title: "CarebearBooks — Financial care for Washington caregiving facilities",
-  description: "Bookkeeping, payroll, and tax preparation built exclusively for Adult Family Homes, Assisted Living, and Nursing Homes across Washington State.",
+  title: "CarebearBooks — Accounting for Washington small businesses",
+  description: "Bookkeeping, payroll, and tax preparation for small businesses across Washington State.",
   other: {
     "codex-preview": "development",
   },
@@ -22,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body><Header />{children}<Footer /></body>
     </html>
   );
 }
