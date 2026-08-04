@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
-  title: "Ledgerworks — Back-office for King County CPA firms",
-  description: "White-label bookkeeping, tax prep, and payroll for licensed CPA firms across King County.",
+  title: "CarebearBooks — Financial care for Washington caregiving facilities",
+  description: "Bookkeeping, payroll, and tax preparation built exclusively for Adult Family Homes, Assisted Living, and Nursing Homes across Washington State.",
   other: {
     "codex-preview": "development",
   },
